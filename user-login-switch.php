@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: User Login Switch
- * Plugin URI:  https://github.com/buildpressdev/user-login-switch
+ * Plugin URI:  https://github.com/ProtoXenTech/user-login-switch
  * Description: Administrator-only one-click user switching for testing and support.
  * Version:     0.1.0
  * Author:      buildpressdev
